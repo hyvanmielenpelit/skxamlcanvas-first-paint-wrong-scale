@@ -5,6 +5,8 @@ first bitmap with `Dpi = 1`. At `Loaded` the brush is scaled by `1 / Rasterizati
 80% of the canvas's size at 125% display scaling (67% at 150%), anchored to the top-left corner, until the next repaint
 runs.
 
+Reported as https://github.com/dotnet/SkiaSharp/issues/6043.
+
 Tested with SkiaSharp.Views.WinUI 4.159.0, Windows App SDK 2.5.1, .NET SDK 11.0.101, Windows 11.
 
 ## What it does
