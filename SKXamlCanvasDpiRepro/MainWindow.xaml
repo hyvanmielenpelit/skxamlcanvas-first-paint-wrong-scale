@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="SKXamlCanvasDpiRepro.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="SKXamlCanvas DPI repro">
+    <Grid x:Name="RootGrid" Padding="12" ColumnSpacing="12">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0" Spacing="4">
+            <TextBlock Text="Added in CompositionTarget.Rendering" />
+            <StackPanel x:Name="LatePanel" Spacing="4" />
+        </StackPanel>
+        <StackPanel Grid.Column="1" Spacing="4">
+            <TextBlock Text="Added from a DispatcherQueue callback" />
+            <StackPanel x:Name="ControlPanel" Spacing="4" />
+        </StackPanel>
+    </Grid>
+</Window>
